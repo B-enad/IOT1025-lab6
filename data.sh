@@ -9,7 +9,7 @@ echo "Charlie" >> students.txt
 echo "David" >> students.txt
 echo "Student list:"
 cat students.txt
-echo "Total students: $(wc -1 < students.txt)"
+echo "Total students: $(wc -l < students.txt)"
 echo "Files in directory:"
 ls -lh
 echo "Practice completed!"
